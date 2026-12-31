@@ -54,7 +54,7 @@ export const zhNavbar = [
 					items:
 						[
 							{ text: 'OA内网', link: 'https://oa.puancn.top/seeyon/main.do' },
-							{ text: 'OA外网', link: 'https://oa.puankj.top:9443/seeyon/index.jsp' },
+							{ text: 'OA外网', link: 'https://pa.puancn.top:9443/seeyon/index.jsp' },
 
 						]
 				},
@@ -79,8 +79,8 @@ export const zhNavbar = [
 					text: 'NAS存储',
 					items:
 						[
-							{ text: 'DS423', link: 'https://ds423.puankj.top:5001/#/signin' },
-							{ text: 'RS2423+', link: 'https://nas.puankj.top/#/signin' },
+							{ text: 'DS423', link: 'https://ds423.puancn.top:5001/#/signin' },
+							{ text: 'RS2423+', link: 'https://nas.puancn.top' },
 						]
 
 				},
@@ -100,7 +100,7 @@ export const zhNavbar = [
 					items:
 						[
 							{ text: 'VPN登录', link: 'https://vpn.puancn.top:4430/portal/#!/login' },
-						    { text: '下载中心', link: '/zh/baidu.md' }
+						    { text: '仓位打印', link: 'https://claw.dakecn.top/Site/index.html' }
 
 						]
 
