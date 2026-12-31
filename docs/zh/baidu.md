@@ -18,7 +18,7 @@
 
 ### 热敏打印机 - GP1324D：
 
-- [GP-1324D驱动程序](https://code.puancn.top:3001/uploads/docs/佳博驱动/适用于全系列条码打印机 GP-1124T, GP-1924T, GP-1324D等。桌面系统：Windows 11、Windows 10、Windows 8 、 Windows 8.1 、Windows 7。服务器系统：Server 2019、Server 2016、Server2012 and 2012 R2、Server 2008 R2。.exe)
+- [GP-1324D驱动程序](https://code.puancn.top:3001/uploads/docs/佳博驱动/gp1324d.exe)
 
 ### 碳带二维码打印机：
 
